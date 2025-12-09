@@ -1,0 +1,25 @@
+﻿@page "/profile"
+
+<PageTitle>Student Profile</PageTitle>
+
+<div class="container my-5 text-center">
+    @* Student Photo *@
+    <img src="@photoPath" alt="Student Photo" class="img-fluid rounded shadow" style="max-height: 300px;" />
+
+    @* Student Name *@
+    <h2 class="display-5 mt-4">@studentName</h2>
+
+    @* Course Name *@
+    <h4 class="text-muted">@courseName</h4>
+
+    @* Batch Year *@
+    <p class="lead">@batchYear</p>
+</div>
+
+@code {
+    // Define variables with static values
+    private string photoPath = "images/student1.jpg";
+    private string studentName = "Student Name";
+    private string courseName = ".NET MAUI Hybrid Training";
+    private string batchYear = "2025";
+}
